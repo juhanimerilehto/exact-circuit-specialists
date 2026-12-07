@@ -1,0 +1,58 @@
+{
+  "scope": "exact format only",
+  "mandatory_verification": true,
+  "specialists": {
+    "REAL": {
+      "cap": 256,
+      "files": {
+        "config.json": "134dc1ec02db293c215b2cc50a6b7fd77dd7ba3e4c4694a271e59fd5ef1044aa",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "ea5e83aaf521af3259530d6634643d76fefb3286ac7c48f9da553037392182dc",
+        "native-tokenizer.json": "bb6689ae8ae0d3c5336109f2b5e3c9f24fe297d1c86e708834b52efe474b5bdc",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "repo": "merileijona/exact-circuit-real-product-124m",
+      "revision": "b27dc7e818d8e802d70b11ef18f5f1fa61c5945f"
+    },
+    "EQUATORIAL": {
+      "cap": 256,
+      "files": {
+        "config.json": "134dc1ec02db293c215b2cc50a6b7fd77dd7ba3e4c4694a271e59fd5ef1044aa",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "923b91a8f4288b852007fb31789a80a62d7db5c92fef4a03d0bfd1a458d65eaa",
+        "native-tokenizer.json": "bb6689ae8ae0d3c5336109f2b5e3c9f24fe297d1c86e708834b52efe474b5bdc",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "repo": "merileijona/exact-circuit-equatorial-product-124m",
+      "revision": "2d4ceb19ca152c66ff20c497c5d135a90b14dfe7"
+    },
+    "ENTANGLED": {
+      "cap": 4096,
+      "files": {
+        "config.json": "134dc1ec02db293c215b2cc50a6b7fd77dd7ba3e4c4694a271e59fd5ef1044aa",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "98c3073c0fad21bdf91801b5b4fe495253a044af2fe424e7c7665032ee707eaf",
+        "native-tokenizer.json": "a42defde2d1420d622ea5034b1ef4a1453ebbbfcffc0febb1d4f99084158ec7a",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "repo": "merileijona/exact-circuit-two-branch-entangled-124m",
+      "revision": "6d03407425529075a52eda136d31a41c620e6d59"
+    }
+  },
+  "version": "1.0.0",
+  "training": {
+    "repo": "merileijona/exact-circuit-specialists-training",
+    "revision": "de570d29e3ceb2c8b729151ed14e082ce9762aa3"
+  },
+  "public_benchmark": {
+    "repo": "merileijona/exact-circuit-specialists-benchmark",
+    "revision": "ee73456d6c4a29f0b7601f519b801400859cc51a",
+    "files": {
+      "questions.jsonl": "c0a682586af60134bddce24d4964e0e612413f8f3c335cfa47866be6b7ebe152",
+      "requests.jsonl": "ee8d56616c3eca3ed61bad3db337cd8b7893cc16f65149c968b854e7dd119371",
+      "protocol.json": "c416e126ffeab919944124d070cc0e41544d0c3c66cc7abcd2a626118d87f9b6",
+      "predictions.jsonl": "d29ee1017ff28b7f47fa9b08576f533ff3ff04f1a0c8c82960090dbfae47d080",
+      "score.json": "ef00b15ad9e21a3030a4df121a17b640574b7a66b87cd93860a66653248cc6a2"
+    }
+  }
+}

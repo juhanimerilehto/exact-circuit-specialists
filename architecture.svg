@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610"
+     role="img" aria-labelledby="title description">
+  <title id="title">Exact circuit specialists</title>
+  <desc id="description">An exact-format request passes an input check and routes to one of three 124M
+  circuit models. A verifier simulates the first OpenQASM program. Unsupported requests and failed
+  circuits are held. Successful circuits are returned unchanged.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111d32"/>
+      <stop offset="1" stop-color="#0b1323"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5 0 10Z" fill="#8498b7"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, Segoe UI, sans-serif; fill: #f0f5ff; }
+      .kicker { fill: #82e1c4; font-weight: 700; font-size: 15px; letter-spacing: 3px; }
+      .title { font-weight: 750; font-size: 43px; }
+      .lead { fill: #b7c8df; font-size: 21px; }
+      .head { font-weight: 700; font-size: 21px; }
+      .small { fill: #c1cde0; font-size: 17px; }
+      .tag { font-weight: 650; font-size: 16px; }
+      .path { fill: none; stroke: #8498b7; stroke-width: 2; marker-end: url(#arrow); }
+      .trunk { fill: none; stroke: #8498b7; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1178" height="608" rx="26" fill="url(#background)" stroke="#2f4464" stroke-width="2"/>
+  <text x="52" y="54" class="kicker">OPENQASM 2.0 · EXACT FORMAT</text>
+  <text x="52" y="108" class="title">One request, one first circuit</text>
+  <text x="54" y="146" class="lead">Three learned generators with a numerical check before delivery.</text>
+  <path d="M52 173H1128" stroke="#304462"/>
+
+  <rect x="48" y="213" width="228" height="82" rx="14" fill="#1b2b45" stroke="#425777"/>
+  <text x="67" y="245" class="head">User request</text>
+  <text x="67" y="272" class="small">State and wire bindings</text>
+  <path class="path" d="M162 295V320"/>
+  <rect x="48" y="321" width="228" height="91" rx="14" fill="#1b2b45" stroke="#58729a"/>
+  <text x="67" y="355" class="head">Check and route</text>
+  <text x="67" y="383" class="small">Deterministic input check</text>
+  <path class="path" d="M162 412V484"/>
+
+  <text x="340" y="210" class="tag" fill="#82e1c4">ONE OF THREE 124M MODELS</text>
+  <rect x="340" y="229" width="327" height="69" rx="13" fill="#142d34" stroke="#417b72"/>
+  <text x="360" y="259" class="head">Real product</text>
+  <text x="360" y="282" class="small">2–3 qubits · signed angles</text>
+  <rect x="340" y="321" width="327" height="91" rx="13" fill="#142d34" stroke="#417b72"/>
+  <text x="360" y="357" class="head">Equatorial product</text>
+  <text x="360" y="385" class="small">2–3 qubits · local phases</text>
+  <rect x="340" y="436" width="327" height="69" rx="13" fill="#142d34" stroke="#417b72"/>
+  <text x="360" y="466" class="head">Two-branch entangled</text>
+  <text x="360" y="489" class="small">2–5 qubits · relative phase</text>
+  <path class="trunk" d="M276 367H306V264M306 367V471"/>
+  <path class="path" d="M306 264H338M306 367H338M306 471H338"/>
+
+  <path class="trunk" d="M667 264H720V471H667M667 367H720"/>
+  <path class="path" d="M720 367H777"/>
+  <rect x="779" y="321" width="350" height="91" rx="14" fill="#202c49" stroke="#788cdf"/>
+  <text x="800" y="355" class="head">Verify the first circuit</text>
+  <text x="800" y="383" class="small">Simulate and compare the ideal state</text>
+  <path class="path" d="M954 321V285"/>
+  <rect x="779" y="213" width="350" height="71" rx="14" fill="#143832" stroke="#589e87"/>
+  <text x="800" y="244" class="head">Return the original circuit</text>
+  <text x="800" y="268" class="small">Verified OpenQASM · unchanged</text>
+  <path class="path" d="M954 412V484"/>
+
+  <rect x="48" y="486" width="228" height="62" rx="13" fill="#352b30" stroke="#8d685f"/>
+  <text x="67" y="523" class="head">Hold the request</text>
+  <rect x="779" y="486" width="350" height="62" rx="13" fill="#352b30" stroke="#8d685f"/>
+  <text x="800" y="523" class="head">Hold the circuit</text>
+  <text x="53" y="579" class="small">A hold returns a status with no circuit.</text>
+</svg>

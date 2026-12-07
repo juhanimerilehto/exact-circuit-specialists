@@ -1,0 +1,12 @@
+{
+  "python": "3.12.14",
+  "platform": "win32",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.56.2",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.6.2",
+    "numpy": "2.5.3",
+    "qiskit": "2.5.2"
+  }
+}
