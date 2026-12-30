@@ -1,5 +1,7 @@
 # Exact Circuit Specialists
 
+> **[Generation 2 research preview](gen2/README.md)** adds seven 5.25M specialists in a separate ten-family runner. See the [scorecard](gen2/REPORT.md) and [Hugging Face collection](https://huggingface.co/collections/merileijona/exact-circuit-specialists-generation-2-6b356b600928e785e2373356). The commands below continue to run the stable three-model release.
+
 Three from-scratch 124M models write complete OpenQASM 2.0 circuits for narrowly specified ideal quantum states. The Windows CUDA harness routes an exact-format request to one model, checks the first circuit by simulation, and returns it unchanged if it passes.
 
 ![Exact-format request routes to one of three 124M specialists, then its first circuit is verified and returned unchanged or held.](architecture.svg)

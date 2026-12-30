@@ -1,0 +1,239 @@
+{
+  "version": "v2.0.0-preview.1",
+  "mandatory_verification": true,
+  "specialists": {
+    "REAL": {
+      "slot": 1,
+      "files": {
+        "config.json": "134dc1ec02db293c215b2cc50a6b7fd77dd7ba3e4c4694a271e59fd5ef1044aa",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "ea5e83aaf521af3259530d6634643d76fefb3286ac7c48f9da553037392182dc",
+        "native-tokenizer.json": "bb6689ae8ae0d3c5336109f2b5e3c9f24fe297d1c86e708834b52efe474b5bdc",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 124428416,
+      "attention": "eager",
+      "context": 8192,
+      "prefix": 3072,
+      "cap": 256,
+      "batch": 4,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-real-product-124m",
+      "revision": "b27dc7e818d8e802d70b11ef18f5f1fa61c5945f"
+    },
+    "EQUATORIAL": {
+      "slot": 2,
+      "files": {
+        "config.json": "134dc1ec02db293c215b2cc50a6b7fd77dd7ba3e4c4694a271e59fd5ef1044aa",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "923b91a8f4288b852007fb31789a80a62d7db5c92fef4a03d0bfd1a458d65eaa",
+        "native-tokenizer.json": "bb6689ae8ae0d3c5336109f2b5e3c9f24fe297d1c86e708834b52efe474b5bdc",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 124428416,
+      "attention": "eager",
+      "context": 8192,
+      "prefix": 3072,
+      "cap": 256,
+      "batch": 4,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-equatorial-product-124m",
+      "revision": "2d4ceb19ca152c66ff20c497c5d135a90b14dfe7"
+    },
+    "ENTANGLED": {
+      "slot": 3,
+      "files": {
+        "config.json": "134dc1ec02db293c215b2cc50a6b7fd77dd7ba3e4c4694a271e59fd5ef1044aa",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "98c3073c0fad21bdf91801b5b4fe495253a044af2fe424e7c7665032ee707eaf",
+        "native-tokenizer.json": "a42defde2d1420d622ea5034b1ef4a1453ebbbfcffc0febb1d4f99084158ec7a",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 124428416,
+      "attention": "eager",
+      "context": 8192,
+      "prefix": 3072,
+      "cap": 4096,
+      "batch": 4,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-two-branch-entangled-124m",
+      "revision": "6d03407425529075a52eda136d31a41c620e6d59"
+    },
+    "signed-graph": {
+      "slot": 4,
+      "files": {
+        "config.json": "723b5123732153437771eec2bd3cbb3a9b709efc3098bd2bd0e977ad1d59f835",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "cbe4232aaab5ce52229983734ae1f9d2b23b22799e75281b8fbabebf10226d26",
+        "native-tokenizer.json": "efff87031b4ef3dfb51cbb4a1998819aa8babde80e055bb623001b507881f902",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 5253376,
+      "attention": "sdpa",
+      "context": 512,
+      "prefix": 256,
+      "cap": 256,
+      "batch": 32,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-signed-graph-5m",
+      "revision": "db43b2781dfb0dda2b039baa778e337de6bfaa46"
+    },
+    "weighted-branch": {
+      "slot": 5,
+      "files": {
+        "config.json": "723b5123732153437771eec2bd3cbb3a9b709efc3098bd2bd0e977ad1d59f835",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "52f07a1bc521cda70ad0956c47325eadedb835f1d1a4d6d1326706f2f331d622",
+        "native-tokenizer.json": "65124b5e769e6fd5d3df7bd20bb72934c638b27bb2bd4234010fdb33546aea58",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 5253376,
+      "attention": "sdpa",
+      "context": 512,
+      "prefix": 256,
+      "cap": 256,
+      "batch": 32,
+      "positions": {
+        "align_digits": true
+      },
+      "repo": "merileijona/exact-circuit-weighted-branch-5m",
+      "revision": "9aa89adab399a68594dff5207602d1cb710e5aa0"
+    },
+    "complex-product": {
+      "slot": 6,
+      "files": {
+        "config.json": "723b5123732153437771eec2bd3cbb3a9b709efc3098bd2bd0e977ad1d59f835",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "af10a7d7614c3708c8df4df6e917bca95e6ecf363e66482016374d94cc6e00cf",
+        "native-tokenizer.json": "3d75a5faa3d500101a1cea7d568194d582f0d30e563f513bfb1d3d9abeb5783f",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 5253376,
+      "attention": "sdpa",
+      "context": 512,
+      "prefix": 256,
+      "cap": 256,
+      "batch": 32,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-complex-product-5m",
+      "revision": "224db6b63bb4b18c89014c3a61424be24ab954a0"
+    },
+    "entangled-pairs": {
+      "slot": 7,
+      "files": {
+        "config.json": "723b5123732153437771eec2bd3cbb3a9b709efc3098bd2bd0e977ad1d59f835",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "4accbfbcd5beeaed3bb9ea9d112823711075e4f848193f916d70c81c6c0c416e",
+        "native-tokenizer.json": "3d75a5faa3d500101a1cea7d568194d582f0d30e563f513bfb1d3d9abeb5783f",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 5253376,
+      "attention": "sdpa",
+      "context": 512,
+      "prefix": 256,
+      "cap": 256,
+      "batch": 32,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-entangled-pairs-5m",
+      "revision": "ffa487053422dbf838968ad1e4ff157cb4bdcc3e"
+    },
+    "single-excitation": {
+      "slot": 8,
+      "files": {
+        "config.json": "723b5123732153437771eec2bd3cbb3a9b709efc3098bd2bd0e977ad1d59f835",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "033a01d3beed8f790509f2f36b0ca0fcfb8da37b6913b2a0215ec8e1c8a334d0",
+        "native-tokenizer.json": "3d75a5faa3d500101a1cea7d568194d582f0d30e563f513bfb1d3d9abeb5783f",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 5253376,
+      "attention": "sdpa",
+      "context": 512,
+      "prefix": 256,
+      "cap": 256,
+      "batch": 32,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-single-excitation-5m",
+      "revision": "86f1601c2ef52bd328a10a1b3b18ff5e3309d82a"
+    },
+    "affine-plane": {
+      "slot": 9,
+      "files": {
+        "config.json": "723b5123732153437771eec2bd3cbb3a9b709efc3098bd2bd0e977ad1d59f835",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "9b7ed02ccaf7dd04ea17ce4843a906060f79cc0958e39c3c903053904b4a630a",
+        "native-tokenizer.json": "9d612754267443b1cae2a6a99bfae7d33f0ffe8172817caa9b09682d61f048b7",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 5253376,
+      "attention": "sdpa",
+      "context": 512,
+      "prefix": 256,
+      "cap": 256,
+      "batch": 32,
+      "positions": {
+        "align_fields": true,
+        "fixed_suffix": true,
+        "line_positions": true
+      },
+      "repo": "merileijona/exact-circuit-affine-plane-5m",
+      "revision": "e4ee2fb71295787d400478e4a8733a05299a282f"
+    },
+    "weight-two": {
+      "slot": 10,
+      "files": {
+        "config.json": "723b5123732153437771eec2bd3cbb3a9b709efc3098bd2bd0e977ad1d59f835",
+        "generation_config.json": "6d14cc96443ff069b776e97db85d7a6296259c14b14136291deadc78c1e04123",
+        "model.safetensors": "9b3f724bdb824835a5d518f9ce74da3d58bd23a2c9e0487cfb78114387934c93",
+        "native-tokenizer.json": "3d75a5faa3d500101a1cea7d568194d582f0d30e563f513bfb1d3d9abeb5783f",
+        "tokenizer.json": "6b2628b4a574bb144dd7af6dc270cad9e9010d3ce8d611e1d0521a9673c7d82a"
+      },
+      "parameters": 5253376,
+      "attention": "sdpa",
+      "context": 512,
+      "prefix": 256,
+      "cap": 256,
+      "batch": 32,
+      "positions": {},
+      "repo": "merileijona/exact-circuit-weight-two-5m",
+      "revision": "cae344dae3b330a4e18fe34ab63bd6ed88527bb9"
+    }
+  },
+  "training": {
+    "repo": "merileijona/exact-circuit-specialists-gen2-training",
+    "revision": "0f993e51234cc534a123cc483eb3779a421cd48b",
+    "files": {
+      "README.md": "2cd2f72763931287e222086a2500f7430ec3626e18ed0d40e782a2406a1ae15f",
+      "provenance.json": "37e5b9ea668af00966d0aca66d572d7df4b0dda32d004ad4347dda3ad0405663",
+      "data/signed-graph.jsonl": "9e2923aeff8cc01b6950857946663f7dc6fcc034e3248327a66e978db5a3bb12",
+      "orders/signed-graph.json": "3ab276cc6ac579e62d3bbee12da6a0cc7c5f9ec56a933dfa2ffd2e25b94c6367",
+      "data/weighted-branch.jsonl": "becd040557fd5d79f826ce6d38b4e4dbfc46037c89dbdfbeb41455ab8b528282",
+      "orders/weighted-branch.json": "d9edfa218e2d605f1b24ce683be0507a926626cfb347f312a1aa3a8ab1289e25",
+      "data/complex-product.jsonl": "d090f654a7c4ab501280b35c9ed2ba4707526c263328d5e86d09bdfcadaa5322",
+      "orders/complex-product.json": "afc46db06f06285140ac525c4e3ce3b77d0710aef4de29ba2649c85548baf2d6",
+      "data/entangled-pairs.jsonl": "16e5965fa61e7f51144246f804dd673a678b784fd04a0c557c2cc7d53d168c68",
+      "orders/entangled-pairs.json": "afc46db06f06285140ac525c4e3ce3b77d0710aef4de29ba2649c85548baf2d6",
+      "data/single-excitation.jsonl": "b35dd69243a2e08ca86278110ce972f935f2971610e1314fd5899cfc29e253b9",
+      "orders/single-excitation.json": "afc46db06f06285140ac525c4e3ce3b77d0710aef4de29ba2649c85548baf2d6",
+      "data/affine-plane.jsonl": "195cc9c009f4e825b635de5109b48cfa5fe05f735c2aeab376c97f893691ae4b",
+      "orders/affine-plane.json": "afc46db06f06285140ac525c4e3ce3b77d0710aef4de29ba2649c85548baf2d6",
+      "data/weight-two.jsonl": "b876a92ffadca1da07bff9a380a5f65fa4e66cd6019a63ee3b2bbb6c8738964e",
+      "orders/weight-two.json": "afc46db06f06285140ac525c4e3ce3b77d0710aef4de29ba2649c85548baf2d6"
+    }
+  },
+  "original_training": {
+    "repo": "merileijona/exact-circuit-specialists-training",
+    "revision": "de570d29e3ceb2c8b729151ed14e082ce9762aa3"
+  },
+  "original_public_benchmark": {
+    "repo": "merileijona/exact-circuit-specialists-benchmark",
+    "revision": "ee73456d6c4a29f0b7601f519b801400859cc51a",
+    "files": {
+      "questions.jsonl": "c0a682586af60134bddce24d4964e0e612413f8f3c335cfa47866be6b7ebe152",
+      "requests.jsonl": "ee8d56616c3eca3ed61bad3db337cd8b7893cc16f65149c968b854e7dd119371",
+      "protocol.json": "c416e126ffeab919944124d070cc0e41544d0c3c66cc7abcd2a626118d87f9b6",
+      "predictions.jsonl": "d29ee1017ff28b7f47fa9b08576f533ff3ff04f1a0c8c82960090dbfae47d080",
+      "score.json": "ef00b15ad9e21a3030a4df121a17b640574b7a66b87cd93860a66653248cc6a2"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"id":"review-real-public","prompt":"On two qubits starting at zero I need an independent real product state. Each factor is cos(t/2)|0> + sin(t/2)|1>. Use t=0.276816 radians on q[0] and t=1.841375 radians on q[1]. Return OpenQASM 2.0 with qelib1.inc and no measurements."}

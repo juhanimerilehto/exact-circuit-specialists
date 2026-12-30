@@ -1,0 +1,22 @@
+{
+  "model": "qwen3.5:9b",
+  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "options": {
+    "temperature": 0,
+    "top_k": 1,
+    "seed": 1902,
+    "repeat_penalty": 1,
+    "presence_penalty": 0,
+    "num_ctx": 2048,
+    "num_predict": 128,
+    "num_gpu": 99
+  },
+  "ollama": "0.40.24",
+  "systems_sha256": "49b5cafdab8c1afdda21ead78a39c48cdd47fbd8d079f85a451d37a0bb9f1cfc",
+  "tokenizer_repo": "Qwen/Qwen3.5-4B",
+  "tokenizer_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "think": false,
+  "raw": true
+}
